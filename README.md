@@ -15,4 +15,4 @@
 - `JavaScript`
 
 ## 🔗 Демо
-- Посмотрите сайт: [Gericht](https://gulnaz-web.github.io/Gericht/)
+- Посмотрите сайт: [Gericht](https://gulnaz-web.github.io/gericht/)
